@@ -144,7 +144,7 @@ export default function App() {
         </div>
         <div className="mobile-status"><span>{index + 1} / {products.length}</span><span>Swipe to explore</span></div>
 
-        <div className="featured-position" key={product.id}>
+        <div className="featured-position">
           <FeaturedCard product={product} />
         </div>
       </main>
